@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Reset body margin */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #020203; /* Match our dark theme */
+}
